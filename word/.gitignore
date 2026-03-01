@@ -1,0 +1,32 @@
+# Data
+data/train/
+data/val/
+data/test/
+
+# Checkpoints (keep .gitkeep)
+checkpoints/*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+*.csv
+*.log
+
+# Virtual environment
+/.venv/
+
